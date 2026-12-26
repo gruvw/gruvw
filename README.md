@@ -6,7 +6,7 @@
 - 🥅 2027 Goals:
   - Build a first <a href="https://github.com/gruvw/uniso" target="_blank">Uniso</a> prototype
   - Post past projects on my website: <a href="https://gruvw.com/projects" target="_blank">gruvw.com</a>
-  - Carry on the development of <a href="https://github.com/gruvw/open_items" target="_blank">Open-Items</a>
+  - Carry on the development of <a href="https://github.com/gruvw/ulido" target="_blank">Ulido</a> (previously called Open-Items)
 - 📫 How to reach me: gruvw.dev@gmail.com
 - 😄 Pronouns: He/Him
 - 🖥️ Operating System: GNU/Linux, [NixOS](https://nixos.org/), [Niri](https://github.com/niri-wm/niri) (see my [.dotfiles](https://github.com/gruvw/dotfiles))
